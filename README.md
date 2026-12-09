@@ -1,6 +1,6 @@
 # moOde song lyrics reader
 
-Shows the lyrics of the currently playing track in a separate web page.
+Shows the lyrics of the [moOde](https://moodeaudio.org) currently playing track in a separate web page.
 
 Supports plain and synchronised lyrics, embedded in the track file or read from an `.lrc` file with the same name next to it (it does not fetch lyrics from online services). With synchronised lyrics the current line is highlighted (word by word with enhanced LRC), and a tap on a line moves the track to that line.
 
