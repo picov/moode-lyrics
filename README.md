@@ -4,7 +4,7 @@ Shows the lyrics of the [moOde](https://moodeaudio.org) currently playing track 
 
 Supports plain and synchronised lyrics, embedded in the track file or read from an `.lrc` file with the same name next to it (it does not fetch lyrics from online services). With synchronised lyrics the current line is highlighted (word by word with enhanced LRC), and a tap on a line moves the track to that line.
 
-It is designed to be as independent of moOde as possible, so that it keeps working across moOde versions:
+It is designed to be as independent of moOde as possible, so that it keeps working across moOde versions (and probably OTA updates):
 
 - it talks directly to MPD to get the playback status and the file path of the current track
 
